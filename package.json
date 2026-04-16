@@ -14,5 +14,8 @@
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "zalo-api-final": "^2.1.1"
+  },
+  "optionalDependencies": {
+    "zalo-qr-login": "github:buivanthiem/zalo#66243fe49e154e717d554e8a76984b5ac31d2b9f"
   }
 }
